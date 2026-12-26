@@ -1,0 +1,9 @@
+# Raw data is too large for GitHub; download it from data.sba.gov
+data/*.csv
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+
+# Power BI temporary files
+*.pbix.bak
